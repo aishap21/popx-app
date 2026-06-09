@@ -3,7 +3,7 @@
 A React JS mobile UI app built as part of an internship qualifier assignment.
 
 ## 🔗 Live Demo
-[View Live on Netlify](https://your-netlify-link.netlify.app)
+[View Live on Netlify](https://spontaneous-basbousa-29db5e.netlify.app)
 
 ## 📱 About
 PopX is a mobile-first onboarding UI with 4 screens:
